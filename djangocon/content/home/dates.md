@@ -19,7 +19,7 @@ month entirely to drop it.
   <div class="month">
     <h3>November 2026</h3>
     <div class="date-items">
-      <div class="date-item"><span class="date">15th</span> Call for Participation deadline</div>
+      <div class="date-item"><span class="date">15th</span> Call for Participation deadline (CET/Vienna)</div>
       <div class="date-item"><span class="date">30th</span> Grants applications opening</div>
       <div class="date-item"><span class="date">30th</span> Early bird ticket sales close</div>
     </div>
